@@ -1,8 +1,0 @@
-site_name: 2024112775 个人主页
-
-theme:
-  name: material
-
-nav:
-  - 首页: index.md
-  - 科研经历: research.md
